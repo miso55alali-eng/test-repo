@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مناطق المملكة العربية السعودية</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-overlay">
+            <div class="header-content">
+                <div class="logo-area">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="30" cy="30" r="28" stroke="#c8a96e" stroke-width="2"/>
+                            <path d="M15 30 Q22 20 30 25 Q38 30 45 20" stroke="#c8a96e" stroke-width="2" fill="none"/>
+                            <path d="M15 38 Q22 28 30 33 Q38 38 45 28" stroke="#c8a96e" stroke-width="1.5" fill="none"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <h1>مناطق المملكة</h1>
+                        <span>المملكة العربية السعودية</span>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <a href="#regions">المناطق</a>
+                    <a href="#about">عن الموقع</a>
+                </nav>
+                <!-- زر الهمبرجر -->
+                <button class="hamburger" id="hamburgerBtn" aria-label="فتح القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- القائمة المنسدلة -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="#regions">المناطق</a>
+            <a href="#about">عن الموقع</a>
+            <a href="qassim.html">منطقة القصيم</a>
+            <a href="jouf.html">منطقة الجوف</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge">اكتشف المملكة</div>
+            <h2 class="hero-title">استكشف مناطق<br><span class="highlight">المملكة العربية السعودية</span></h2>
+            <p class="hero-subtitle">رحلة عبر التاريخ والحضارة والطبيعة في قلب الجزيرة العربية</p>
+            <a href="#regions" class="hero-btn">ابدأ الاستكشاف</a>
+        </div>
+        <div class="hero-scroll">
+            <span>اسحب للأسفل</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Regions Section -->
+    <section class="regions-section" id="regions">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">المناطق الجغرافية</span>
+                <h2>اختر منطقتك</h2>
+                <p>اكتشف جمال وتاريخ مناطق المملكة العربية السعودية</p>
+            </div>
+
+            <div class="regions-grid">
+
+                <!-- القصيم -->
+                <div class="region-card" id="qassim-card">
+                    <div class="card-image-wrapper">
+                        <img src="qassim.jpg" alt="منطقة القصيم" class="card-image">
+                        <div class="card-overlay"></div>
+                        <div class="region-badge">منطقة القصيم</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 40 40" fill="none">
+                                <path d="M20 5 L35 15 L35 35 L5 35 L5 15 Z" stroke="#c8a96e" stroke-width="1.5" fill="none"/>
+                                <path d="M15 35 L15 25 L25 25 L25 35" stroke="#c8a96e" stroke-width="1.5" fill="none"/>
+                                <circle cx="20" cy="18" r="3" stroke="#c8a96e" stroke-width="1.5" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3>منطقة القصيم</h3>
+                        <p>تُعدّ منطقة القصيم من أبرز مناطق المملكة العربية السعودية، وتشتهر بتمورها الفاخرة وتراثها العريق وحضارتها الأصيلة.</p>
+                        <div class="cities-preview">
+                            <span class="city-tag">بريدة</span>
+                            <span class="city-tag">عنيزة</span>
+                            <span class="city-tag">الرس</span>
+                            <span class="city-tag">المذنب</span>
+                        </div>
+                        <a href="qassim.html" class="card-btn">
+                            استكشف القصيم
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 12H5M12 5l-7 7 7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- الجوف -->
+                <div class="region-card" id="jouf-card">
+                    <div class="card-image-wrapper">
+                        <img src="jouf_region.jpg" alt="منطقة الجوف" class="card-image">
+                        <div class="card-overlay"></div>
+                        <div class="region-badge">منطقة الجوف</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 40 40" fill="none">
+                                <path d="M20 5 L35 15 L35 35 L5 35 L5 15 Z" stroke="#c8a96e" stroke-width="1.5" fill="none"/>
+                                <path d="M15 35 L15 25 L25 25 L25 35" stroke="#c8a96e" stroke-width="1.5" fill="none"/>
+                                <circle cx="20" cy="18" r="3" stroke="#c8a96e" stroke-width="1.5" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3>منطقة الجوف</h3>
+                        <p>تُعدّ منطقة الجوف من أعرق مناطق المملكة العربية السعودية، وتزخر بالمواقع الأثرية والتاريخية كقلعة مارد الشهيرة.</p>
+                        <div class="cities-preview">
+                            <span class="city-tag">سكاكا</span>
+                            <span class="city-tag">دومة الجندل</span>
+                        </div>
+                        <a href="jouf.html" class="card-btn">
+                            استكشف الجوف
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 12H5M12 5l-7 7 7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-tag">عن الموقع</span>
+                    <h2>دليلك الشامل لمناطق المملكة</h2>
+                    <p>يهدف هذا الموقع إلى تقديم معلومات شاملة ودقيقة عن مناطق المملكة العربية السعودية ومدنها، من خلال استعراض أبرز معالمها الجغرافية والتاريخية والثقافية.</p>
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-num">2</span>
+                            <span class="stat-label">منطقة</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">6</span>
+                            <span class="stat-label">مدينة</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">∞</span>
+                            <span class="stat-label">معلومة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="buraidah.jpg" alt="المملكة العربية السعودية">
+                    <div class="image-frame"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>مناطق المملكة</h3>
+                    <p>دليلك الشامل لاستكشاف مناطق المملكة العربية السعودية</p>
+                </div>
+                <div class="footer-links">
+                    <h4>المناطق</h4>
+                    <ul>
+                        <li><a href="qassim.html">منطقة القصيم</a></li>
+                        <li><a href="jouf.html">منطقة الجوف</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>مدن القصيم</h4>
+                    <ul>
+                        <li><a href="buraidah.html">بريدة</a></li>
+                        <li><a href="unaizah.html">عنيزة</a></li>
+                        <li><a href="alrass.html">الرس</a></li>
+                        <li><a href="almithnab.html">المذنب</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>مدن الجوف</h4>
+                    <ul>
+                        <li><a href="sakaka.html">سكاكا</a></li>
+                        <li><a href="dumat.html">دومة الجندل</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2025 - مناطق المملكة العربية السعودية</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+<script>
+// ===== قائمة الهمبرجر =====
+(function() {
+    const btn  = document.getElementById('hamburgerBtn');
+    const menu = document.getElementById('mobileMenu');
+    if (!btn || !menu) return;
+
+    btn.addEventListener('click', function () {
+        this.classList.toggle('active');
+        menu.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.mobile-nav a').forEach(link => {
+        link.addEventListener('click', () => {
+            btn.classList.remove('active');
+            menu.classList.remove('open');
+        });
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+            btn.classList.remove('active');
+            menu.classList.remove('open');
+        }
+    });
+})();
+</script>

@@ -1,0 +1,80 @@
+/* ===== CSS خاص بمدينة سكاكا ===== */
+
+/* لون مميز لسكاكا - أزرق سماوي */
+:root {
+    --city-color: #4a7fa5;
+    --city-gradient: linear-gradient(135deg, #4a7fa5 0%, #2a5f85 100%);
+}
+
+.city-hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--city-gradient);
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.city-hero-content h2 { animation: fadeInUp 0.8s ease 0.1s both; }
+.city-hero-content .subtitle { animation: fadeInUp 0.8s ease 0.2s both; }
+.city-tags { animation: fadeInUp 0.8s ease 0.3s both; }
+
+/* ===== قائمة الهمبرجر ===== */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1100;
+}
+.hamburger span {
+    display: block;
+    width: 26px;
+    height: 2.5px;
+    background-color: var(--gold, #c8a96e);
+    border-radius: 4px;
+    transition: all 0.35s ease;
+    transform-origin: center;
+}
+.hamburger.active span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.active span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+.mobile-menu {
+    position: fixed;
+    top: 72px; right: 0; left: 0;
+    background: rgba(13,13,13,0.98);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(200,169,110,0.15);
+    z-index: 999;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+}
+.mobile-menu.open { max-height: 400px; padding: 8px 0 16px; }
+.mobile-nav { display: flex; flex-direction: column; padding: 8px 24px; gap: 4px; }
+.mobile-nav a {
+    display: block;
+    padding: 13px 16px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #f5f0e8;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    font-family: 'Tajawal', sans-serif;
+}
+.mobile-nav a:hover { background: rgba(200,169,110,0.1); color: var(--gold, #c8a96e); padding-right: 24px; }
+
+@media (max-width: 768px) {
+    .hamburger { display: flex; }
+    .header-spacer { display: none; }
+}

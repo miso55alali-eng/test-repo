@@ -1,0 +1,123 @@
+/* ===== CSS خاص بمدينة الرس ===== */
+
+/* لون مميز للرس - بني ترابي */
+:root {
+    --city-color: #b07850;
+    --city-color-light: #d09870;
+    --city-color-dark: #906040;
+    --city-gradient: linear-gradient(135deg, #b07850 0%, #906040 100%);
+}
+
+.site-header { border-bottom-color: rgba(176, 120, 80, 0.2); }
+
+.city-hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--city-gradient);
+}
+
+.highlight-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: rgba(176, 120, 80, 0.06);
+    border: 1px solid rgba(176, 120, 80, 0.2);
+    border-right: 4px solid var(--city-color);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 28px;
+}
+
+.highlight-icon { font-size: 2.4rem; flex-shrink: 0; line-height: 1; }
+
+.highlight-box h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--city-color);
+    margin-bottom: 8px;
+}
+
+.highlight-box p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.city-tag-item {
+    background: rgba(176, 120, 80, 0.12);
+    border-color: rgba(176, 120, 80, 0.3);
+    color: var(--city-color);
+}
+
+.landmark-card:hover {
+    background: rgba(176, 120, 80, 0.05);
+    border-color: rgba(176, 120, 80, 0.3);
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.city-hero-content h2 { animation: fadeInUp 0.8s ease 0.1s both; }
+.city-hero-content .subtitle { animation: fadeInUp 0.8s ease 0.2s both; }
+.city-tags { animation: fadeInUp 0.8s ease 0.3s both; }
+
+/* ===== قائمة الهمبرجر ===== */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1100;
+}
+.hamburger span {
+    display: block;
+    width: 26px;
+    height: 2.5px;
+    background-color: var(--gold, #c8a96e);
+    border-radius: 4px;
+    transition: all 0.35s ease;
+    transform-origin: center;
+}
+.hamburger.active span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.active span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+.mobile-menu {
+    position: fixed;
+    top: 72px; right: 0; left: 0;
+    background: rgba(13,13,13,0.98);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(200,169,110,0.15);
+    z-index: 999;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+}
+.mobile-menu.open { max-height: 400px; padding: 8px 0 16px; }
+.mobile-nav { display: flex; flex-direction: column; padding: 8px 24px; gap: 4px; }
+.mobile-nav a {
+    display: block;
+    padding: 13px 16px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #f5f0e8;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    font-family: 'Tajawal', sans-serif;
+}
+.mobile-nav a:hover { background: rgba(200,169,110,0.1); color: var(--gold, #c8a96e); padding-right: 24px; }
+
+@media (max-width: 768px) {
+    .hamburger { display: flex; }
+    .header-spacer { display: none; }
+}
